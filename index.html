@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aether Labs | Premium Digital Products & Experiences</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Aether Labs designs and builds premium digital products, scalable software architecture, and immersive user experiences for forward-thinking enterprises.">
+    <meta name="keywords" content="digital agency, software engineering, product design, UI/UX design, AI solutions, branding, cloud engineering">
+    <meta name="author" content="Aether Labs">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://aetherlabs.dev/">
+    <meta property="og:title" content="Aether Labs | Premium Digital Products & Experiences">
+    <meta property="og:description" content="Aether Labs designs and builds premium digital products, scalable software architecture, and immersive user experiences.">
+    <meta property="og:image" content="assets/hero_visual.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Aether Labs | Premium Digital Products & Experiences">
+    <meta property="twitter:description" content="Aether Labs designs and builds premium digital products, scalable software architecture, and immersive user experiences.">
+    <meta property="twitter:image" content="assets/hero_visual.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Blur Decorative Elements -->
+    <div class="glow-bg glow-1" aria-hidden="true"></div>
+    <div class="glow-bg glow-2" aria-hidden="true"></div>
+    <div class="glow-bg glow-3" aria-hidden="true"></div>
+
+    <!-- Navigation Header -->
+    <header class="header" id="main-header">
+        <div class="container header-container">
+            <a href="#home" class="logo" id="logo-link">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-icon">
+                    <rect x="2" y="2" width="28" height="28" rx="6" stroke="url(#logo-grad)" stroke-width="2.5"/>
+                    <path d="M16 7L24 21H8L16 7Z" fill="url(#logo-grad)"/>
+                    <defs>
+                        <linearGradient id="logo-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                            <stop stop-color="#6366f1"/>
+                            <stop offset="1" stop-color="#06b6d4"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span>Aether<span class="gradient-text">Labs</span></span>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" id="nav-item-home">Home</a></li>
+                    <li><a href="#about" class="nav-link" id="nav-item-about">About</a></li>
+                    <li><a href="#services" class="nav-link" id="nav-item-services">Services</a></li>
+                    <li><a href="#testimonials" class="nav-link" id="nav-item-testimonials">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link" id="nav-item-contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-outline btn-sm hide-mobile" id="cta-header">Get in Touch</a>
+                <!-- Mobile Toggle Button -->
+                <button class="mobile-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Toggle navigation menu">
+                    <span class="burger-bar bar-1"></span>
+                    <span class="burger-bar bar-2"></span>
+                    <span class="burger-bar bar-3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-content reveal fade-in-up">
+                    <div class="badge" id="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span>Now launching next-gen UI initiatives</span>
+                    </div>
+                    <h1 class="hero-title" id="hero-main-title">
+                        Designing the digital <span class="gradient-text">interfaces</span> of tomorrow.
+                    </h1>
+                    <p class="hero-subtitle">
+                        We design and engineer high-end software solutions, beautiful immersive web systems, and intelligent digital products powered by modern technology and premium design.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary" id="hero-primary-cta">
+                            Start a Project
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="btn-icon">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#about" class="btn btn-secondary" id="hero-secondary-cta">Explore Labs</a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual reveal scale-up">
+                    <div class="visual-wrapper">
+                        <!-- Neon gradient backing glow -->
+                        <div class="visual-glow"></div>
+                        <img src="assets/hero_visual.png" alt="Aether Labs futuristic holographic visual concept" class="hero-img" id="hero-image-asset">
+                        
+                        <!-- Floating Glassmorphic Mini-Card -->
+                        <div class="floating-card c-1" id="float-card-speed">
+                            <div class="card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13 10V3L4 14H11V21L20 10H13Z" fill="url(#logo-grad)"/>
+                                </svg>
+                            </div>
+                            <div class="card-info">
+                                <span class="c-title">99.8% Perf Score</span>
+                                <span class="c-desc">Sub-100ms response</span>
+                            </div>
+                        </div>
+
+                        <div class="floating-card c-2" id="float-card-security">
+                            <div class="card-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 12L11 14L15 10M12 3L3 7V13C3 17.5 7 21 12 22C17 21 21 17.5 21 13V7L12 3Z" stroke="url(#logo-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="card-info">
+                                <span class="c-title">Enterprise Shield</span>
+                                <span class="c-desc">Secure by design</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About/Features Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header reveal fade-in-up">
+                    <span class="section-tag">Who We Are</span>
+                    <h2 class="section-title">Engineered for quality, designed for distinction</h2>
+                    <p class="section-subtitle">
+                        We blend creative artistic vision with rigorous architectural execution. Our philosophies ensure your products load faster, look gorgeous, and scale effortlessly.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card reveal fade-in-up" id="feature-1">
+                        <div class="feature-icon-wrapper">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feat-icon">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="3" y1="9" x2="21" y2="9"/>
+                                <line x1="9" y1="21" x2="9" y2="9"/>
+                            </svg>
+                        </div>
+                        <h3>Adaptive Systems</h3>
+                        <p>Fluid, layout-agnostic interfaces that translate perfectly onto any screen size, device, or input format.</p>
+                        <a href="#services" class="feature-link" id="feat-link-1">Learn more &rarr;</a>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card reveal fade-in-up" id="feature-2">
+                        <div class="feature-icon-wrapper">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feat-icon">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="10 8 16 12 10 16 10 8"/>
+                            </svg>
+                        </div>
+                        <h3>Cinematic Motion</h3>
+                        <p>Enriching user interaction with dynamic micro-interactions, responsive states, and narrative scroll animations.</p>
+                        <a href="#services" class="feature-link" id="feat-link-2">Learn more &rarr;</a>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card reveal fade-in-up" id="feature-3">
+                        <div class="feature-icon-wrapper">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feat-icon">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l-7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3>Scale Architecture</h3>
+                        <p>Robust cloud frameworks and decoupled client structures capable of handling millions of requests with ease.</p>
+                        <a href="#services" class="feature-link" id="feat-link-3">Learn more &rarr;</a>
+                    </div>
+
+                    <!-- Feature Card 4 -->
+                    <div class="feature-card reveal fade-in-up" id="feature-4">
+                        <div class="feature-icon-wrapper">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feat-icon">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+                        <h3>Business Growth</h3>
+                        <p>Aligning custom creative aesthetics to concrete business funnels, helping startups and enterprises drive revenue.</p>
+                        <a href="#services" class="feature-link" id="feat-link-4">Learn more &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header reveal fade-in-up">
+                    <span class="section-tag">Our Capabilities</span>
+                    <h2 class="section-title">What we build for you</h2>
+                    <p class="section-subtitle">
+                        From strategy to execution, we craft products that stand out. Select a category below to explore how we can help elevate your digital presence.
+                    </p>
+                </div>
+
+                <!-- Interactive Service Showcase Tabs -->
+                <div class="services-container reveal fade-in-up">
+                    <div class="services-tabs" role="tablist" aria-label="Services List">
+                        <button class="tab-btn active" id="tab-design" role="tab" aria-selected="true" aria-controls="panel-design">
+                            <span class="tab-number">01</span> Product Design
+                        </button>
+                        <button class="tab-btn" id="tab-dev" role="tab" aria-selected="false" aria-controls="panel-dev">
+                            <span class="tab-number">02</span> Engineering
+                        </button>
+                        <button class="tab-btn" id="tab-ai" role="tab" aria-selected="false" aria-controls="panel-ai">
+                            <span class="tab-number">03</span> AI & Strategy
+                        </button>
+                        <button class="tab-btn" id="tab-brand" role="tab" aria-selected="false" aria-controls="panel-brand">
+                            <span class="tab-number">04</span> Brand Identities
+                        </button>
+                    </div>
+
+                    <div class="services-panels">
+                        <!-- Panel Design -->
+                        <div class="tab-panel active" id="panel-design" role="tabpanel" aria-labelledby="tab-design">
+                            <div class="panel-content">
+                                <div class="panel-text">
+                                    <h3>High-Fidelity Interface Design</h3>
+                                    <p>We craft immersive visual journeys. By mapping real user behavior and iterating on advanced prototypes, we build user flows that eliminate friction and inspire loyalty.</p>
+                                    <ul class="panel-bullets">
+                                        <li>User Experience & Interaction Flow Mapping</li>
+                                        <li>High-Fidelity UI Prototyping</li>
+                                        <li>Tailored Design Systems & Guidelines</li>
+                                        <li>Usability Testing & Conversion Optimization</li>
+                                    </ul>
+                                </div>
+                                <div class="panel-graphics">
+                                    <!-- Embedded visual diagram -->
+                                    <div class="graphic-box">
+                                        <div class="wireframe-rect header-w"></div>
+                                        <div class="wireframe-row">
+                                            <div class="wireframe-rect side-w"></div>
+                                            <div class="wireframe-rect main-w">
+                                                <span class="pulse-dot"></span>
+                                            </div>
+                                        </div>
+                                        <div class="wireframe-row">
+                                            <div class="wireframe-rect footer-w"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel Dev -->
+                        <div class="tab-panel" id="panel-dev" role="tabpanel" aria-labelledby="tab-dev" hidden>
+                            <div class="panel-content">
+                                <div class="panel-text">
+                                    <h3>Advanced Front-End & Cloud Architecture</h3>
+                                    <p>Our code is written for speed, security, and extensibility. We build robust systems that compile quickly, load instantaneously, and require minimal maintenance over time.</p>
+                                    <ul class="panel-bullets">
+                                        <li>Modern Single Page Web Applications</li>
+                                        <li>Decoupled Headless CMS Integrations</li>
+                                        <li>Global Edge Deployments (Vercel, AWS, Cloudflare)</li>
+                                        <li>Secure Database & API Integrations</li>
+                                    </ul>
+                                </div>
+                                <div class="panel-graphics">
+                                    <div class="graphic-box code-style">
+                                        <div class="code-line"><span class="c-purple">const</span> client = <span class="c-cyan">new</span> <span class="c-yellow">AetherClient</span>();</div>
+                                        <div class="code-line indent-1"><span class="c-purple">await</span> client.<span class="c-blue">deploy</span>({</div>
+                                        <div class="code-line indent-2">edge: <span class="c-green">true</span>,</div>
+                                        <div class="code-line indent-2">cache: <span class="c-green">'99s'</span>,</div>
+                                        <div class="code-line indent-2">securityMode: <span class="c-green">'shield'</span></div>
+                                        <div class="code-line indent-1">});</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel AI -->
+                        <div class="tab-panel" id="panel-ai" role="tabpanel" aria-labelledby="tab-ai" hidden>
+                            <div class="panel-content">
+                                <div class="panel-text">
+                                    <h3>AI Agents & Intelligence Strategy</h3>
+                                    <p>We leverage generative AI and large language models to automate workflows, build custom chatbots, and unlock insights buried deep in enterprise data.</p>
+                                    <ul class="panel-bullets">
+                                        <li>Custom LLM Integrations (Gemini, OpenAI)</li>
+                                        <li>Retrieval-Augmented Generation (RAG) Architectures</li>
+                                        <li>Autonomous Workflow Automations</li>
+                                        <li>Data Mining & Semantic Search Implementation</li>
+                                    </ul>
+                                </div>
+                                <div class="panel-graphics">
+                                    <div class="graphic-box ai-graph">
+                                        <div class="ai-node n-1">AI</div>
+                                        <div class="ai-line l-1"></div>
+                                        <div class="ai-node n-2">RAG</div>
+                                        <div class="ai-line l-2"></div>
+                                        <div class="ai-node n-3">API</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel Brand -->
+                        <div class="tab-panel" id="panel-brand" role="tabpanel" aria-labelledby="tab-brand" hidden>
+                            <div class="panel-content">
+                                <div class="panel-text">
+                                    <h3>Cohesive Brand Ecosystems</h3>
+                                    <p>A brand is more than a logo; it is the unique emotional imprint left on a customer. We construct strong brand voices, visual assets, and palettes that define market leaders.</p>
+                                    <ul class="panel-bullets">
+                                        <li>Creative Direction & Art Guidelines</li>
+                                        <li>Logo Design & Vector Typography</li>
+                                        <li>Visual Collaterals & Marketing Assets</li>
+                                        <li>Tone of Voice & Brand Playbooks</li>
+                                    </ul>
+                                </div>
+                                <div class="panel-graphics">
+                                    <div class="graphic-box brand-style">
+                                        <div class="brand-swatch s-1">Aa</div>
+                                        <div class="brand-swatch s-2">Bb</div>
+                                        <div class="brand-swatch s-3">Cc</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <div class="section-header reveal fade-in-up">
+                    <span class="section-tag">Client Stories</span>
+                    <h2 class="section-title">Trusted by industry visionaries</h2>
+                    <p class="section-subtitle">
+                        See what our partners say about the speed, aesthetics, and technical depth we deliver.
+                    </p>
+                </div>
+
+                <!-- Testimonial Slider / Carousel -->
+                <div class="testimonial-carousel-wrapper reveal scale-up">
+                    <div class="carousel-container" id="carousel-track">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                            <div class="quote-icon">“</div>
+                            <blockquote class="testimonial-text">
+                                Aether Labs completely transformed our application interface. The micro-animations and visual styling are incredibly premium, and the front-end code is extremely optimized. Our website page speed score jumped from 62 to 99, directly translating to a 24% increase in sign-ups.
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" id="avatar-1">
+                                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="24" cy="24" r="24" fill="#6366f1" fill-opacity="0.2"/>
+                                        <circle cx="24" cy="18" r="8" fill="#6366f1"/>
+                                        <path d="M10 38C10 30.268 16.268 24 24 24C31.732 24 38 30.268 38 38" stroke="#6366f1" stroke-width="3"/>
+                                    </svg>
+                                </div>
+                                <div class="author-details">
+                                    <cite class="author-name">Sarah Jenkins</cite>
+                                    <span class="author-title">VP of Product, CloudScale Inc.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="2 of 3" hidden>
+                            <div class="quote-icon">“</div>
+                            <blockquote class="testimonial-text">
+                                The engineering depth of their team is unmatched. They delivered an enterprise-grade AI chatbot platform within 6 weeks, complete with secure cloud infrastructure and a stunning dashboard. Working with Aether Labs was a game-changer for our development cycle.
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" id="avatar-2">
+                                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="24" cy="24" r="24" fill="#06b6d4" fill-opacity="0.2"/>
+                                        <circle cx="24" cy="18" r="8" fill="#06b6d4"/>
+                                        <path d="M10 38C10 30.268 16.268 24 24 24C31.732 24 38 30.268 38 38" stroke="#06b6d4" stroke-width="3"/>
+                                    </svg>
+                                </div>
+                                <div class="author-details">
+                                    <cite class="author-name">David Thorne</cite>
+                                    <span class="author-title">CTO, NeuralCraft Ltd.</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide" role="group" aria-roledescription="slide" aria-label="3 of 3" hidden>
+                            <div class="quote-icon">“</div>
+                            <blockquote class="testimonial-text">
+                                They don't just build what you ask; they think deeply about the business goals. Aether Labs refined our core product vision, created a matching modern brand language, and executed a responsive landing page that blew our investors away during our series A round.
+                            </blockquote>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" id="avatar-3">
+                                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <circle cx="24" cy="24" r="24" fill="#a855f7" fill-opacity="0.2"/>
+                                        <circle cx="24" cy="18" r="8" fill="#a855f7"/>
+                                        <path d="M10 38C10 30.268 16.268 24 24 24C31.732 24 38 30.268 38 38" stroke="#a855f7" stroke-width="3"/>
+                                    </svg>
+                                </div>
+                                <div class="author-details">
+                                    <cite class="author-name">Elena Rostova</cite>
+                                    <span class="author-title">Co-Founder, Synthetix.ai</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slider Controls -->
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev-btn" id="carousel-prev" aria-label="Previous Testimonial">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="19" y1="12" x2="5" y2="12"></line>
+                                <polyline points="12 19 5 12 12 5"></polyline>
+                            </svg>
+                        </button>
+                        <div class="carousel-dots" id="carousel-dots-container">
+                            <button class="dot active" data-slide="0" aria-label="Go to slide 1"></button>
+                            <button class="dot" data-slide="1" aria-label="Go to slide 2"></button>
+                            <button class="dot" data-slide="2" aria-label="Go to slide 3"></button>
+                        </div>
+                        <button class="carousel-btn next-btn" id="carousel-next" aria-label="Next Testimonial">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="contact-wrapper">
+                    <!-- Left info panel -->
+                    <div class="contact-info-panel reveal slide-left">
+                        <span class="section-tag">Get in Touch</span>
+                        <h2 class="section-title">Let's create something remarkable together</h2>
+                        <p class="section-subtitle">
+                            Ready to scale your next digital product? Have a question about how we work? Reach out and we'll reply within 24 hours.
+                        </p>
+
+                        <div class="contact-methods">
+                            <!-- Email -->
+                            <div class="method-item" id="method-email">
+                                <div class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                        <polyline points="22,6 12,13 2,6"/>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <span class="method-label">Email Us</span>
+                                    <a href="mailto:hello@aetherlabs.dev" class="method-val">hello@aetherlabs.dev</a>
+                                </div>
+                            </div>
+
+                            <!-- Office -->
+                            <div class="method-item" id="method-location">
+                                <div class="method-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/>
+                                        <circle cx="12" cy="10" r="3"/>
+                                    </svg>
+                                </div>
+                                <div class="method-details">
+                                    <span class="method-label">HQ Office</span>
+                                    <span class="method-val">San Francisco, California</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right form panel -->
+                    <div class="contact-form-panel reveal slide-right">
+                        <form id="contact-form" class="glass-form" novalidate>
+                            <h3 class="form-title">Send a Message</h3>
+                            
+                            <!-- Name Field -->
+                            <div class="form-group">
+                                <input type="text" id="contact-name" name="name" required placeholder=" " class="form-input">
+                                <label for="contact-name" class="form-label">Full Name</label>
+                                <span class="error-msg" id="name-error">Please enter your name</span>
+                            </div>
+
+                            <!-- Email Field -->
+                            <div class="form-group">
+                                <input type="email" id="contact-email" name="email" required placeholder=" " class="form-input">
+                                <label for="contact-email" class="form-label">Email Address</label>
+                                <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                            </div>
+
+                            <!-- Project Type (Select) -->
+                            <div class="form-group">
+                                <select id="contact-service" name="service" required class="form-input select-input">
+                                    <option value="" disabled selected hidden></option>
+                                    <option value="design">Product UI/UX Design</option>
+                                    <option value="development">Full-Stack Development</option>
+                                    <option value="ai">AI Integration & Strategy</option>
+                                    <option value="brand">Brand Ecosystem Strategy</option>
+                                </select>
+                                <label for="contact-service" class="form-label">What do you need?</label>
+                                <span class="error-msg" id="service-error">Please select a service</span>
+                            </div>
+
+                            <!-- Project Budget Range Slider -->
+                            <div class="form-group budget-group">
+                                <label class="budget-label-static">Estimated Budget: <span id="budget-value" class="gradient-text">$50,000+</span></label>
+                                <input type="range" id="contact-budget" name="budget" min="10000" max="250000" step="5000" value="50000" class="budget-slider">
+                                <div class="budget-ticks">
+                                    <span>$10k</span>
+                                    <span>$100k</span>
+                                    <span>$250k+</span>
+                                </div>
+                            </div>
+
+                            <!-- Message Area -->
+                            <div class="form-group">
+                                <textarea id="contact-message" name="message" required placeholder=" " class="form-input text-area"></textarea>
+                                <label for="contact-message" class="form-label">Project Details / Message</label>
+                                <span class="error-msg" id="message-error">Please describe your project</span>
+                            </div>
+
+                            <!-- Form Status Notifications -->
+                            <div class="form-status" id="form-status-alert" role="alert" hidden>
+                                <span class="status-icon"></span>
+                                <span class="status-text"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">
+                                Send Message
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="btn-icon">
+                                    <path d="M22 2L11 13M22 2L15 22L11 13M11 13L2 9L22 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <svg width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-icon">
+                        <rect x="2" y="2" width="28" height="28" rx="6" stroke="url(#footer-logo-grad)" stroke-width="2.5"/>
+                        <path d="M16 7L24 21H8L16 7Z" fill="url(#footer-logo-grad)"/>
+                        <defs>
+                            <linearGradient id="footer-logo-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#6366f1"/>
+                                <stop offset="1" stop-color="#06b6d4"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>Aether<span class="gradient-text">Labs</span></span>
+                </a>
+                <p class="brand-desc">Designing and engineering the digital interfaces of tomorrow. Secure, responsive, scalable, and premium.</p>
+                <div class="social-links">
+                    <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" aria-label="Follow Aether Labs on Twitter" class="social-link" id="soc-twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    </a>
+                    <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="Connect with Aether Labs on LinkedIn" class="social-link" id="soc-linkedin">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="View Aether Labs GitHub" class="social-link" id="soc-github">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Labs</a></li>
+                    <li><a href="#services">Capabilities</a></li>
+                    <li><a href="#testimonials">Client Success</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-column">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#services">Product Design</a></li>
+                    <li><a href="#services">Cloud Engineering</a></li>
+                    <li><a href="#services">AI Automation</a></li>
+                    <li><a href="#services">Brand Strategy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-column subscription-column">
+                <h4>Stay Updated</h4>
+                <p>Subscribe to our newsletter for insights on design, tech, and intelligence.</p>
+                <form id="newsletter-form" class="newsletter-form" novalidate>
+                    <input type="email" id="newsletter-email" name="email" required placeholder="Enter your email" aria-label="Email address for subscription">
+                    <button type="submit" class="btn btn-primary btn-sm" id="newsletter-submit" aria-label="Subscribe">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </form>
+                <span class="error-msg" id="newsletter-error">Please enter a valid email</span>
+                <span class="success-msg" id="newsletter-success">Subscribed successfully!</span>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Aether Labs. All rights reserved. Created with absolute attention to detail.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="main.js"></script>
+</body>
+</html>

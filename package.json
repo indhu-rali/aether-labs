@@ -1,0 +1,23 @@
+{
+  "name": "aether-labs-website",
+  "version": "1.0.0",
+  "description": "Premium digital product lab website for Aether Labs",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y http-server ./ -p 3000",
+    "dev": "npx -y http-server ./ -p 3000"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "keywords": [
+    "static",
+    "agency",
+    "portfolio",
+    "responsive",
+    "animations"
+  ],
+  "author": "Aether Labs",
+  "license": "ISC"
+}
